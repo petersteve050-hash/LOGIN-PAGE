@@ -1,0 +1,105 @@
+<!-- Save this file as: universities.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanzania Universities</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+            padding:30px;
+        }
+
+        h1{
+            text-align:center;
+            color:#003366;
+            margin-bottom:30px;
+        }
+
+        .container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            border-radius:12px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card h3{
+            color:#0066cc;
+            margin-bottom:10px;
+        }
+
+        .card p{
+            color:#555;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Universities in Tanzania</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>University of Dar es Salaam</h3>
+            <p>Located in Dar es Salaam</p>
+        </div>
+
+        <div class="card">
+            <h3>Ardhi University</h3>
+            <p>Specialized in land and architecture studies</p>
+        </div>
+
+        <div class="card">
+            <h3>University of Dodoma</h3>
+            <p>Located in Dodoma</p>
+        </div>
+
+        <div class="card">
+            <h3>Mzumbe University</h3>
+            <p>Known for business and public administration</p>
+        </div>
+
+        <div class="card">
+            <h3>Nelson Mandela African Institution</h3>
+            <p>Science and technology university</p>
+        </div>
+
+        <div class="card">
+            <h3>Sokoine University of Agriculture</h3>
+            <p>Focused on agriculture studies</p>
+        </div>
+
+        <div class="card">
+            <h3>Mbeya University of Science and Technology</h3>
+            <p>Engineering and technology programs</p>
+        </div>
+
+        <div class="card">
+            <h3>Muhimbili University</h3>
+            <p>Medical and health sciences university</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
